@@ -16,7 +16,7 @@ app.get("/blocking", (req, res) => {
     });
 
     worker.on("error", (err) => {
-        res.status(400).send(`An Error occured : ${err}`);
+        res.status(400).send(`An Error occurred : ${err}`);
     });
 });
 

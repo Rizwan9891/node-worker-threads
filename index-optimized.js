@@ -18,7 +18,7 @@ function createWorker() {
         });
 
         worker.on("error", (err) => {
-            reject(`An Error occured : ${err}`);
+            reject(`An Error occurred : ${err}`);
         });
     });
 }
